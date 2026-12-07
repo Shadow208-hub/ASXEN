@@ -1,0 +1,25 @@
+from fastapi import APIRouter
+
+from api import agriculture, assistant, auth, billing, clients, commandes, commerce, dashboard, depenses, documents, entreprise, imports, meta, modules, pieces, produits, sites, whatsapp
+
+api_router = APIRouter()
+api_router.include_router(auth.router, prefix="/auth", tags=["Authentification"])
+api_router.include_router(meta.router, tags=["Référentiels"])
+api_router.include_router(entreprise.router, prefix="/entreprise", tags=["Entreprise"])
+api_router.include_router(dashboard.router, prefix="/dashboard", tags=["Tableau de bord"])
+api_router.include_router(clients.router, prefix="/clients", tags=["Clients"])
+api_router.include_router(clients.router_fournisseurs, prefix="/fournisseurs", tags=["Fournisseurs"])
+api_router.include_router(produits.router, prefix="/produits", tags=["Produits & stock"])
+api_router.include_router(pieces.router, prefix="/pieces", tags=["Devis, factures, avoirs"])
+api_router.include_router(depenses.router, prefix="/depenses", tags=["Dépenses"])
+api_router.include_router(documents.router, prefix="/documents", tags=["Documents & OCR"])
+api_router.include_router(imports.router, prefix="/imports", tags=["Import Excel / CSV"])
+api_router.include_router(assistant.router, prefix="/assistant", tags=["Assistant"])
+api_router.include_router(billing.router, prefix="/billing", tags=["Abonnement & paiements"])
+api_router.include_router(modules.router, prefix="/modules", tags=["Modules sectoriels"])
+api_router.include_router(sites.router_etablissements, prefix="/etablissements", tags=["Établissements"])
+api_router.include_router(sites.router_entrepots, prefix="/entrepots", tags=["Entrepôts"])
+api_router.include_router(commandes.router, prefix="/commandes", tags=["Commandes clients et fournisseurs"])
+api_router.include_router(commerce.router, prefix="/commerce", tags=["Module Commerce"])
+api_router.include_router(agriculture.router, prefix="/agriculture", tags=["Module Agriculture"])
+api_router.include_router(whatsapp.router, prefix="/whatsapp", tags=["WhatsApp"])
