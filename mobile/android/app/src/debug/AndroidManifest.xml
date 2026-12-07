@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Build de DÉVELOPPEMENT uniquement : autorise le HTTP en clair vers l'émulateur Android (10.0.2.2) et localhost. Le build de production reste en HTTPS strict. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:networkSecurityConfig="@xml/network_security_config_debug" />
+</manifest>
