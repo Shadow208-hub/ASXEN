@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">IAPME</string>
+    <string name="title_activity_main">IAPME</string>
+    <string name="package_name">com.iapme.app</string>
+    <string name="custom_url_scheme">com.iapme.app</string>
+</resources>

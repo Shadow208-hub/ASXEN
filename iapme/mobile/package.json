@@ -1,0 +1,37 @@
+{
+  "name": "iapme-mobile",
+  "version": "4.0.0",
+  "private": true,
+  "description": "Application mobile IAPME (Android et iOS) : coque native Capacitor autour de l'interface web, avec les fichiers embarqués.",
+  "scripts": {
+    "build:web": "node build_web.mjs",
+    "build:web:dev": "node build_web.mjs --dev",
+    "sync": "npm run build:web && cap sync",
+    "android": "npm run sync && cap open android",
+    "ios": "npm run sync && cap open ios",
+    "assets": "node make_icons.mjs && capacitor-assets generate --android --ios --assetPath assets",
+    "test:web": "node build_web.mjs --check"
+  },
+  "dependencies": {
+    "@aparajita/capacitor-biometric-auth": "^10.0.0",
+    "@aparajita/capacitor-secure-storage": "^8.0.1",
+    "@capacitor/android": "^8.6.2",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/browser": "^8.0.5",
+    "@capacitor/core": "^8.6.2",
+    "@capacitor/filesystem": "^8.1.5",
+    "@capacitor/ios": "^8.6.2",
+    "@capacitor/keyboard": "^8.0.0",
+    "@capacitor/share": "^8.0.3",
+    "@capacitor/splash-screen": "^8.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^8.6.2",
+    "esbuild": "^0.25.0",
+    "sharp": "^0.34.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

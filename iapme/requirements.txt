@@ -1,0 +1,24 @@
+# IAPME — dépendances (Python 3.11+)
+fastapi>=0.110
+uvicorn[standard]>=0.27
+SQLAlchemy>=2.0,<3.0
+alembic>=1.13,<2.0          # migrations de schéma (voir alembic.ini)
+pydantic>=2.6,<3.0
+pydantic-settings>=2.2,<3.0
+email-validator>=2.1
+PyJWT>=2.8,<3.0
+bcrypt>=4.0
+cryptography>=42.0          # chiffrement des secrets 2FA au repos (Fernet)
+python-multipart>=0.0.9
+httpx>=0.27
+Pillow>=10.0
+numpy>=1.26
+PyMuPDF>=1.24.3
+openpyxl>=3.1
+reportlab>=4.0
+# OCR : au moins un des deux moteurs. RapidOCR s'installe par pip (aucun binaire système).
+rapidocr-onnxruntime>=1.2.3
+pytesseract>=0.3.10        # nécessite le binaire `tesseract` (plus rapide sur texte imprimé)
+# PostgreSQL en production (optionnel) : psycopg[binary]>=3.1
+# Tests
+pytest>=8.0

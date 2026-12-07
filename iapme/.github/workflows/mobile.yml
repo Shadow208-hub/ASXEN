@@ -1,0 +1,57 @@
+# Compile l'application mobile à chaque modification de mobile/ ou static/.
+# Non exécuté lors du développement (pas de runner ici) : à surveiller au premier lancement.
+name: mobile
+on:
+  push:
+    paths: ["mobile/**", "static/**", ".github/workflows/mobile.yml"]
+  pull_request:
+    paths: ["mobile/**", "static/**"]
+  workflow_dispatch:
+
+env:
+  IAPME_API_BASE: https://app.exemple.com   # remplacez par votre serveur (secret ou variable du dépôt)
+
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: mobile } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: mobile/package-lock.json }
+      - run: npm ci
+      - run: node build_web.mjs
+      - run: node build_web.mjs --check
+
+  android:
+    needs: web
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: mobile } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: mobile/package-lock.json }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - run: npm ci
+      - run: npm run sync
+      - run: ./gradlew assembleDebug
+        working-directory: mobile/android
+      - uses: actions/upload-artifact@v4
+        with: { name: iapme-debug-apk, path: mobile/android/app/build/outputs/apk/debug/*.apk }
+
+  ios:
+    needs: web
+    runs-on: macos-15
+    defaults: { run: { working-directory: mobile } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: mobile/package-lock.json }
+      - run: npm ci
+      - run: npm run sync
+      - name: Archive non signée (vérifie que le projet compile)
+        working-directory: mobile/ios/App
+        run: |
+          xcodebuild -project App.xcodeproj -scheme App -configuration Release \
+            -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO build

@@ -1,0 +1,23 @@
+node_modules/
+www/
+# Généré par `cap sync` (copie de www et de la configuration dans les projets natifs)
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/capacitor.plugins.json
+ios/App/App/public/
+ios/App/App/capacitor.config.json
+ios/App/App/config.xml
+# Compilation
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/capacitor-cordova-android-plugins/build/
+ios/App/Pods/
+ios/DerivedData/
+ios/App/build/
+# Clés de signature : ne jamais les versionner
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
