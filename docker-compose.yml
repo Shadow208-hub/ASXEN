@@ -1,0 +1,21 @@
+# Démarrage : copiez .env.example en .env, renseignez SECRET_KEY et PUBLIC_URL, puis `docker compose up -d --build`.
+services:
+  app:
+    build: .
+    env_file: .env
+    environment:
+      ENV: production
+      DATABASE_URL: postgresql+psycopg://iapme:${POSTGRES_PASSWORD:-change-me}@db:5432/iapme
+    ports: ["8000:8000"]
+    depends_on: [db]
+    restart: unless-stopped
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: iapme
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change-me}
+      POSTGRES_DB: iapme
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    restart: unless-stopped
+volumes:
+  pgdata:

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>IAPME</title>
+<link rel="icon" href="/static/icons/icon.svg" type="image/svg+xml">
+<style>
+  :root { color-scheme: light dark; --fond: #f1f3f8; --carte: #fff; --encre: #0e1330; --doux: #5a6380; --bleu: #1b3fd1; --ok: #0b7a4b; --ko: #b3261e; }
+  @media (prefers-color-scheme: dark) { :root { --fond: #0e1330; --carte: #181f45; --encre: #f1f3f8; --doux: #aab2d0; --bleu: #7b93ff; --ok: #4fd09a; --ko: #ff8a80; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100dvh; display: grid; place-items: center; padding: 20px; background: var(--fond); color: var(--encre); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { width: min(420px, 100%); background: var(--carte); border-radius: 18px; padding: 28px 24px; text-align: center; box-shadow: 0 8px 30px rgb(14 19 48 / .12); }
+  h1 { font-size: 21px; margin: 12px 0 6px; } p { margin: 0 0 18px; color: var(--doux); }
+  .pastille { width: 56px; height: 56px; border-radius: 50%; margin: 0 auto; display: grid; place-items: center; font-size: 28px; font-weight: 700; color: #fff; background: var(--bleu); }
+  .pastille.ok { background: var(--ok); } .pastille.ko { background: var(--ko); }
+  a.bouton { display: block; padding: 14px 18px; border-radius: 12px; background: var(--bleu); color: #fff; font-weight: 600; text-decoration: none; }
+  a.bouton:focus-visible { outline: 3px solid var(--encre); outline-offset: 2px; }
+  small { display: block; margin-top: 16px; color: var(--doux); }
+</style>
+</head>
+<body>
+<main>
+  <div class="pastille" id="pastille" aria-hidden="true"></div>
+  <h1 id="titre"></h1>
+  <p id="texte"></p>
+  <a class="bouton" id="retour" href="iapme://paiement"></a>
+  <small id="aide"></small>
+</main>
+<script src="/static/js/retour-app.js"></script>
+</body>
+</html>
