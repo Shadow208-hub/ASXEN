@@ -1,0 +1,279 @@
+[
+ {
+  "mdp": "Kiwi#Rapide42",
+  "email": "",
+  "noms": [],
+  "manque": []
+ },
+ {
+  "mdp": "Abcdefg1!",
+  "email": "",
+  "noms": [],
+  "manque": [
+   "suite"
+  ]
+ },
+ {
+  "mdp": "Zx9$kLm2",
+  "email": "",
+  "noms": [],
+  "manque": []
+ },
+ {
+  "mdp": "Zx9$kLm",
+  "email": "",
+  "noms": [],
+  "manque": [
+   "longueur_min"
+  ]
+ },
+ {
+  "mdp": "Zx9$kLm2Qw8!rT4yU",
+  "email": "",
+  "noms": [],
+  "manque": [
+   "longueur_max"
+  ]
+ },
+ {
+  "mdp": "Zx9$kLm2Qw8!rT4y",
+  "email": "",
+  "noms": [],
+  "manque": []
+ },
+ {
+  "mdp": "zx9$klm2qw8",
+  "email": "",
+  "noms": [],
+  "manque": [
+   "majuscule"
+  ]
+ },
+ {
+  "mdp": "ZX9$KLM2QW8",
+  "email": "",
+  "noms": [],
+  "manque": [
+   "minuscule"
+  ]
+ },
+ {
+  "mdp": "Zx$kLmPqRtV",
+  "email": "",
+  "noms": [],
+  "manque": [
+   "chiffre"
+  ]
+ },
+ {
+  "mdp": "Zx9kLm2QwR8",
+  "email": "",
+  "noms": [],
+  "manque": [
+   "symbole"
+  ]
+ },
+ {
+  "mdp": "Zx9$kLm 2Qw",
+  "email": "",
+  "noms": [],
+  "manque": [
+   "espace"
+  ]
+ },
+ {
+  "mdp": "Password1!",
+  "email": "",
+  "noms": [],
+  "manque": [
+   "courant"
+  ]
+ },
+ {
+  "mdp": "P@ssword",
+  "email": "",
+  "noms": [],
+  "manque": [
+   "chiffre"
+  ]
+ },
+ {
+  "mdp": "Azerty123!",
+  "email": "",
+  "noms": [],
+  "manque": [
+   "courant",
+   "suite"
+  ]
+ },
+ {
+  "mdp": "Motdepasse#1",
+  "email": "",
+  "noms": [],
+  "manque": [
+   "courant"
+  ]
+ },
+ {
+  "mdp": "Kiwi#Rapide42",
+  "email": "kiwi.rapide@example.com",
+  "noms": [],
+  "manque": [
+   "personnel"
+  ]
+ },
+ {
+  "mdp": "Jerry#Lune84",
+  "email": "",
+  "noms": [],
+  "manque": []
+ },
+ {
+  "mdp": "Jerry#Lune84",
+  "email": "",
+  "noms": [
+   "Jerry"
+  ],
+  "manque": [
+   "personnel"
+  ]
+ },
+ {
+  "mdp": "Brando@Lune84",
+  "email": "brando.tatsa@example.com",
+  "noms": [],
+  "manque": [
+   "personnel"
+  ]
+ },
+ {
+  "mdp": "Lune#Brando84",
+  "email": "x@example.com",
+  "noms": [
+   "Bougna Tatsa Jerry Brando"
+  ],
+  "manque": [
+   "personnel"
+  ]
+ },
+ {
+  "mdp": "Aaa#Lune8421",
+  "email": "",
+  "noms": [],
+  "manque": [
+   "suite"
+  ]
+ },
+ {
+  "mdp": "Lune#1234Zk",
+  "email": "",
+  "noms": [],
+  "manque": [
+   "suite"
+  ]
+ },
+ {
+  "mdp": "Lune#Abcd9Zk",
+  "email": "",
+  "noms": [],
+  "manque": [
+   "suite"
+  ]
+ },
+ {
+  "mdp": "Qwer#Lune98K",
+  "email": "",
+  "noms": [],
+  "manque": [
+   "suite"
+  ]
+ },
+ {
+  "mdp": "Lune#9876Zkp",
+  "email": "",
+  "noms": [],
+  "manque": [
+   "suite"
+  ]
+ },
+ {
+  "mdp": "Éclair#Été42x",
+  "email": "",
+  "noms": [],
+  "manque": []
+ },
+ {
+  "mdp": "Été#Pomme2026",
+  "email": "",
+  "noms": [],
+  "manque": []
+ },
+ {
+  "mdp": "Zx_kLm2Qw8",
+  "email": "",
+  "noms": [],
+  "manque": []
+ },
+ {
+  "mdp": "",
+  "email": "",
+  "noms": [],
+  "manque": [
+   "longueur_min",
+   "minuscule",
+   "majuscule",
+   "chiffre",
+   "symbole"
+  ]
+ },
+ {
+  "mdp": "Lune#aAa8421",
+  "email": "",
+  "noms": [],
+  "manque": [
+   "suite"
+  ]
+ },
+ {
+  "mdp": "Brando@Lune84",
+  "email": "brando.tatsa@example.com",
+  "noms": [],
+  "manque": [
+   "personnel"
+  ]
+ },
+ {
+  "mdp": "Tatsa#Lune84",
+  "email": "brando.tatsa@example.com",
+  "noms": [],
+  "manque": [
+   "personnel"
+  ]
+ },
+ {
+  "mdp": "Lune#Kb84",
+  "email": "ab@example.com",
+  "noms": [],
+  "manque": []
+ },
+ {
+  "mdp": "Mon-Cafe#2026!",
+  "email": "",
+  "noms": [],
+  "manque": []
+ },
+ {
+  "mdp": "1Aa#1Aa#1Aa#1Aa#",
+  "email": "",
+  "noms": [],
+  "manque": []
+ },
+ {
+  "mdp": "Rose#Cafe7Z",
+  "email": "",
+  "noms": [
+   "Ro"
+  ],
+  "manque": []
+ }
+]
